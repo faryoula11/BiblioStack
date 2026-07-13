@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+redis
+aiokafka
+elasticsearch==8.13.0
+aiohttp
